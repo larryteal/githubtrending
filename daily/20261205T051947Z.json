@@ -1,0 +1,325 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mattpocock",
+        "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gabimoncha",
+        "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mattpocock/skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.  ",
+    "language": "Shell",
+    "stars": "339710",
+    "forks": "28732",
+    "increased": "694 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/laanwj",
+        "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/fanquake",
+        "avatar": "https://avatars.githubusercontent.com/u/863730?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/achow101",
+        "avatar": "https://avatars.githubusercontent.com/u/3782274?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sipa",
+        "avatar": "https://avatars.githubusercontent.com/u/548488?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hebasto",
+        "avatar": "https://avatars.githubusercontent.com/u/32963518?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/bitcoin/bitcoin",
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree  ",
+    "language": "C++",
+    "stars": "91091",
+    "forks": "39543",
+    "increased": "49 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/i-subham23",
+        "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AbhinRustagi",
+        "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ankit-thesys",
+        "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zahlekhan",
+        "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/thesysdev/openui",
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI  ",
+    "language": "TypeScript",
+    "stars": "17374",
+    "forks": "1208",
+    "increased": "231 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/rohitprasad15",
+        "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/devikaverma",
+        "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rkfshakti",
+        "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Ayushdevo",
+        "avatar": "https://avatars.githubusercontent.com/u/147244828?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/andrewyng/openworker",
+    "name": "andrewyng/openworker",
+    "language": "Python",
+    "stars": "20494",
+    "forks": "2964",
+    "increased": "297 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Camilotk",
+        "avatar": "https://avatars.githubusercontent.com/u/30880723?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mateusrovedaa",
+        "avatar": "https://avatars.githubusercontent.com/u/22747307?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/matheusfelipeog",
+        "avatar": "https://avatars.githubusercontent.com/u/50463866?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jeffque",
+        "avatar": "https://avatars.githubusercontent.com/u/6178379?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/alissongdev",
+        "avatar": "https://avatars.githubusercontent.com/u/58952984?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+    "name": "Universidade-Livre/ciencia-da-computacao",
+    "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!  ",
+    "stars": "21345",
+    "forks": "1747",
+    "increased": "59 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ravindu644",
+        "avatar": "https://avatars.githubusercontent.com/u/126038496?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/weblate",
+        "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yoshi3jp",
+        "avatar": "https://avatars.githubusercontent.com/u/82716291?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/snowwolf725",
+        "avatar": "https://avatars.githubusercontent.com/u/447101?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/seriaTvT",
+        "avatar": "https://avatars.githubusercontent.com/u/63958697?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/ravindu644/Droidspaces-OSS",
+    "name": "ravindu644/Droidspaces-OSS",
+    "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty  ",
+    "language": "Kotlin",
+    "stars": "3157",
+    "forks": "370",
+    "increased": "135 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NetVar1337",
+        "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ChazyTheBest",
+        "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/BitterSecurity/Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team  ",
+    "language": "Python",
+    "stars": "7278",
+    "forks": "1466",
+    "increased": "28 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/varonix0",
+        "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/maidul98",
+        "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/akhilmhdh",
+        "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/scott-ray-wilson",
+        "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sheensantoscapadngan",
+        "avatar": "https://avatars.githubusercontent.com/u/65645666?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Infisical/infisical",
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.  ",
+    "language": "TypeScript",
+    "stars": "31456",
+    "forks": "2581",
+    "increased": "66 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/poteto",
+        "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/djiang-jq",
+        "avatar": "https://avatars.githubusercontent.com/u/257394719?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/minupalaniappan",
+        "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ericzakariasson",
+        "avatar": "https://avatars.githubusercontent.com/u/25622412?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/cursor/plugins",
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins  ",
+    "language": "TypeScript",
+    "stars": "21708",
+    "forks": "2640",
+    "increased": "279 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/OrKoN",
+        "avatar": "https://avatars.githubusercontent.com/u/399150?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Lightning00Blade",
+        "avatar": "https://avatars.githubusercontent.com/u/34244704?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yulunz",
+        "avatar": "https://avatars.githubusercontent.com/u/11618243?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/browser-automation-bot",
+        "avatar": "https://avatars.githubusercontent.com/u/133232582?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "name": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents  ",
+    "language": "TypeScript",
+    "stars": "60678",
+    "forks": "4920",
+    "increased": "158 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Yijia-Xiao",
+        "avatar": "https://avatars.githubusercontent.com/u/48253104?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/EdwardoSunny",
+        "avatar": "https://avatars.githubusercontent.com/u/68405458?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/CadeYu",
+        "avatar": "https://avatars.githubusercontent.com/u/91041827?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/luohy15",
+        "avatar": "https://avatars.githubusercontent.com/u/15189961?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/TauricResearch/TradingAgents",
+    "name": "TauricResearch/TradingAgents",
+    "description": " TradingAgents: Towards A gentic Finance Research  ",
+    "language": "TypeScript",
+    "stars": "125249",
+    "forks": "23941",
+    "increased": "215 stars today"
+  }
+]
