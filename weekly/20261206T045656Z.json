@@ -1,0 +1,387 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/eeeasley",
+        "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jleder3",
+        "avatar": "https://avatars.githubusercontent.com/u/235390021?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/steinke-ant",
+        "avatar": "https://avatars.githubusercontent.com/u/294419551?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rfurman",
+        "avatar": "https://avatars.githubusercontent.com/u/1425057?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/anthropics/formal-math",
+    "name": "anthropics/formal-math",
+    "language": "Lean",
+    "stars": "2044",
+    "forks": "262",
+    "increased": "864 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/p-e-w",
+        "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Vinay-Umrethe",
+        "avatar": "https://avatars.githubusercontent.com/u/175500353?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/anrp",
+        "avatar": "https://avatars.githubusercontent.com/u/1325515?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/spikymoth",
+        "avatar": "https://avatars.githubusercontent.com/u/133602907?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/p-e-w/heretic",
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more  ",
+    "language": "Python",
+    "stars": "45746",
+    "forks": "8771",
+    "increased": "2158 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/necatiozmen",
+        "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/omeraplak",
+        "avatar": "https://avatars.githubusercontent.com/u/1110414?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/doanbactam",
+        "avatar": "https://avatars.githubusercontent.com/u/24356000?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/LeeDoYup",
+        "avatar": "https://avatars.githubusercontent.com/u/33016192?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/VoltAgent/awesome-design-md",
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.  ",
+    "stars": "135020",
+    "forks": "14842",
+    "increased": "4625 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/tmchow",
+        "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/iliaal",
+        "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mvanhorn/last30days-skill",
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.  ",
+    "language": "Python",
+    "stars": "81121",
+    "forks": "7537",
+    "increased": "4425 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/zhouxiaoka",
+        "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/HEOJUNFO",
+        "avatar": "https://avatars.githubusercontent.com/u/100739943?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/zhouxiaoka/autoclip",
+    "name": "zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。  ",
+    "language": "Python",
+    "stars": "22400",
+    "forks": "3112",
+    "increased": "4478 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cathrynlavery",
+        "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/cathrynlavery/diagram-design",
+    "name": "cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.  ",
+    "language": "HTML",
+    "stars": "79620",
+    "forks": "5588",
+    "increased": "4816 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nwparker",
+        "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/brennanb2025",
+        "avatar": "https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AmethystLiang",
+        "avatar": "https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OrcaWin",
+        "avatar": "https://avatars.githubusercontent.com/u/293788423?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Jinwoo-H",
+        "avatar": "https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/stablyai/orca",
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.  ",
+    "language": "TypeScript",
+    "stars": "158582",
+    "forks": "10225",
+    "increased": "14537 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/obra",
+        "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arittr",
+        "avatar": "https://avatars.githubusercontent.com/u/5742859?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clkao",
+        "avatar": "https://avatars.githubusercontent.com/u/69736?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arimu1",
+        "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/obra/superpowers",
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.  ",
+    "language": "Shell",
+    "stars": "333407",
+    "forks": "29899",
+    "increased": "5922 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/JLXIA",
+        "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/davideast",
+        "avatar": "https://avatars.githubusercontent.com/u/4570265?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Emp1500",
+        "avatar": "https://avatars.githubusercontent.com/u/201552351?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dalmaer",
+        "avatar": "https://avatars.githubusercontent.com/u/4770?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-labs-code/stitch-skills",
+    "name": "google-labs-code/stitch-skills",
+    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.  ",
+    "language": "TypeScript",
+    "stars": "16769",
+    "forks": "1927",
+    "increased": "2930 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ReganBell",
+        "avatar": "https://avatars.githubusercontent.com/u/5395217?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/16francej",
+        "avatar": "https://avatars.githubusercontent.com/u/12610835?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/garrytan",
+        "avatar": "https://avatars.githubusercontent.com/u/19957?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/evebouf",
+        "avatar": "https://avatars.githubusercontent.com/u/103564765?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/yc-software/qm",
+    "name": "yc-software/qm",
+    "description": "Multiplayer agent harness for teams  ",
+    "language": "TypeScript",
+    "stars": "16369",
+    "forks": "2029",
+    "increased": "530 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/poteto",
+        "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/djiang-jq",
+        "avatar": "https://avatars.githubusercontent.com/u/257394719?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/minupalaniappan",
+        "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ericzakariasson",
+        "avatar": "https://avatars.githubusercontent.com/u/25622412?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/cursor/plugins",
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins  ",
+    "language": "TypeScript",
+    "stars": "21947",
+    "forks": "2763",
+    "increased": "1728 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/i-subham23",
+        "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AbhinRustagi",
+        "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ankit-thesys",
+        "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zahlekhan",
+        "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/thesysdev/openui",
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI  ",
+    "language": "TypeScript",
+    "stars": "18394",
+    "forks": "1347",
+    "increased": "2111 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mjmirza",
+        "avatar": "https://avatars.githubusercontent.com/u/34001140?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/satanyakiv",
+        "avatar": "https://avatars.githubusercontent.com/u/14197992?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/harpreetkbadhan",
+        "avatar": "https://avatars.githubusercontent.com/u/17190925?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mjmirza/app-store-compliance",
+    "name": "mjmirza/app-store-compliance",
+    "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.  ",
+    "language": "Shell",
+    "stars": "11270",
+    "forks": "956",
+    "increased": "3008 stars this week"
+  }
+]
