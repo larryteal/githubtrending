@@ -1,0 +1,444 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/necatiozmen",
+        "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/omeraplak",
+        "avatar": "https://avatars.githubusercontent.com/u/1110414?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/doanbactam",
+        "avatar": "https://avatars.githubusercontent.com/u/24356000?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/LeeDoYup",
+        "avatar": "https://avatars.githubusercontent.com/u/33016192?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/VoltAgent/awesome-design-md",
+    "name": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.  ",
+    "stars": "137793",
+    "forks": "15049",
+    "increased": "7273 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/eeeasley",
+        "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jleder3",
+        "avatar": "https://avatars.githubusercontent.com/u/235390021?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/steinke-ant",
+        "avatar": "https://avatars.githubusercontent.com/u/294419551?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rfurman",
+        "avatar": "https://avatars.githubusercontent.com/u/1425057?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/anthropics/formal-math",
+    "name": "anthropics/formal-math",
+    "language": "Lean",
+    "stars": "2342",
+    "forks": "291",
+    "increased": "804 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/p-e-w",
+        "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Vinay-Umrethe",
+        "avatar": "https://avatars.githubusercontent.com/u/175500353?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/anrp",
+        "avatar": "https://avatars.githubusercontent.com/u/1325515?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/spikymoth",
+        "avatar": "https://avatars.githubusercontent.com/u/133602907?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/p-e-w/heretic",
+    "name": "p-e-w/heretic",
+    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more  ",
+    "language": "Python",
+    "stars": "46494",
+    "forks": "9289",
+    "increased": "1942 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/jesdga95",
+        "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/giveen",
+        "avatar": "https://avatars.githubusercontent.com/u/1180939?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/xyehya",
+        "avatar": "https://avatars.githubusercontent.com/u/38882457?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/florian862-art",
+        "avatar": "https://avatars.githubusercontent.com/u/306474620?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/jesdga95/basalt",
+    "name": "jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell  ",
+    "language": "C++",
+    "stars": "4791",
+    "forks": "943",
+    "increased": "1879 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nwparker",
+        "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/brennanb2025",
+        "avatar": "https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AmethystLiang",
+        "avatar": "https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OrcaWin",
+        "avatar": "https://avatars.githubusercontent.com/u/293788423?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Jinwoo-H",
+        "avatar": "https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/stablyai/orca",
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.  ",
+    "language": "TypeScript",
+    "stars": "167835",
+    "forks": "10789",
+    "increased": "17137 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/rohitprasad15",
+        "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/devikaverma",
+        "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rkfshakti",
+        "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Ayushdevo",
+        "avatar": "https://avatars.githubusercontent.com/u/147244828?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/andrewyng/openworker",
+    "name": "andrewyng/openworker",
+    "language": "Python",
+    "stars": "22350",
+    "forks": "3302",
+    "increased": "2300 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/anerli",
+        "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thrgreenwald",
+        "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ambikeesshh",
+        "avatar": "https://avatars.githubusercontent.com/u/224122452?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/magnitudedev/magnitude",
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.  ",
+    "language": "Rust",
+    "stars": "13778",
+    "forks": "1162",
+    "increased": "3172 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/laanwj",
+        "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/fanquake",
+        "avatar": "https://avatars.githubusercontent.com/u/863730?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/achow101",
+        "avatar": "https://avatars.githubusercontent.com/u/3782274?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sipa",
+        "avatar": "https://avatars.githubusercontent.com/u/548488?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hebasto",
+        "avatar": "https://avatars.githubusercontent.com/u/32963518?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/bitcoin/bitcoin",
+    "name": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree  ",
+    "language": "C++",
+    "stars": "92237",
+    "forks": "39858",
+    "increased": "1486 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/jundot",
+        "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cfbraun",
+        "avatar": "https://avatars.githubusercontent.com/u/6842433?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/LXD-8",
+        "avatar": "https://avatars.githubusercontent.com/u/308763019?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/jundot/omlx",
+    "name": "jundot/omlx",
+    "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar  ",
+    "language": "Python",
+    "stars": "25208",
+    "forks": "2606",
+    "increased": "1007 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/tmchow",
+        "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/iliaal",
+        "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mvanhorn/last30days-skill",
+    "name": "mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.  ",
+    "language": "Python",
+    "stars": "82566",
+    "forks": "7505",
+    "increased": "3692 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/kunkundi",
+        "avatar": "https://avatars.githubusercontent.com/u/29698109?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/pzcn",
+        "avatar": "https://avatars.githubusercontent.com/u/29601158?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kaipol",
+        "avatar": "https://avatars.githubusercontent.com/u/108178985?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jihtsan",
+        "avatar": "https://avatars.githubusercontent.com/u/20720673?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Altairpaca",
+        "avatar": "https://avatars.githubusercontent.com/u/137127498?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/kunkundi/crossdesk",
+    "name": "kunkundi/crossdesk",
+    "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。  ",
+    "language": "C++",
+    "stars": "12921",
+    "forks": "1417",
+    "increased": "2514 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/zhouxiaoka",
+        "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/HEOJUNFO",
+        "avatar": "https://avatars.githubusercontent.com/u/100739943?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/zhouxiaoka/autoclip",
+    "name": "zhouxiaoka/autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。  ",
+    "language": "Python",
+    "stars": "23496",
+    "forks": "3026",
+    "increased": "3360 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/poteto",
+        "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/djiang-jq",
+        "avatar": "https://avatars.githubusercontent.com/u/257394719?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/minupalaniappan",
+        "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ericzakariasson",
+        "avatar": "https://avatars.githubusercontent.com/u/25622412?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/cursor/plugins",
+    "name": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins  ",
+    "language": "TypeScript",
+    "stars": "22640",
+    "forks": "2653",
+    "increased": "1782 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cathrynlavery",
+        "avatar": "https://avatars.githubusercontent.com/u/50469282?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/cathrynlavery/diagram-design",
+    "name": "cathrynlavery/diagram-design",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.  ",
+    "language": "HTML",
+    "stars": "80942",
+    "forks": "5558",
+    "increased": "3943 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/varonix0",
+        "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/maidul98",
+        "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/akhilmhdh",
+        "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/scott-ray-wilson",
+        "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sheensantoscapadngan",
+        "avatar": "https://avatars.githubusercontent.com/u/65645666?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Infisical/infisical",
+    "name": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.  ",
+    "language": "TypeScript",
+    "stars": "33436",
+    "forks": "2917",
+    "increased": "2408 stars this week"
+  }
+]
