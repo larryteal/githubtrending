@@ -1,0 +1,342 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/RockChinQ",
+        "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/huanghuoguoguo",
+        "avatar": "https://avatars.githubusercontent.com/u/60681390?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/multica-agent",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dadachann",
+        "avatar": "https://avatars.githubusercontent.com/u/185672915?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/langbot-app/LangBot",
+    "name": "langbot-app/LangBot",
+    "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  ",
+    "language": "Python",
+    "stars": "21123",
+    "forks": "1983",
+    "increased": "845 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/anerli",
+        "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thrgreenwald",
+        "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ambikeesshh",
+        "avatar": "https://avatars.githubusercontent.com/u/224122452?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/magnitudedev/magnitude",
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.  ",
+    "language": "Rust",
+    "stars": "15718",
+    "forks": "1301",
+    "increased": "1750 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mksglu",
+        "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ipedro",
+        "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ousamabenyounes",
+        "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mksglu/context-mode",
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  ",
+    "language": "JavaScript",
+    "stars": "35652",
+    "forks": "2448",
+    "increased": "438 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/svc-idee-bot",
+        "avatar": "https://avatars.githubusercontent.com/u/116660077?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/actions-user",
+        "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hsinghbisht-sfdc",
+        "avatar": "https://avatars.githubusercontent.com/u/235436070?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/k-j-kim",
+        "avatar": "https://avatars.githubusercontent.com/u/17989954?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gbockus-sf",
+        "avatar": "https://avatars.githubusercontent.com/u/76090802?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/forcedotcom/sf-skills",
+    "name": "forcedotcom/sf-skills",
+    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.  ",
+    "language": "Python",
+    "stars": "1236",
+    "forks": "423",
+    "increased": "4 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/teknium1",
+        "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kshitijk4poor",
+        "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OutThisLife",
+        "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/c2h5oh",
+        "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/BearHuddleston",
+        "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you  ",
+    "language": "Python",
+    "stars": "269879",
+    "forks": "61624",
+    "increased": "376 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nicoloboschi",
+        "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/benfrank241",
+        "avatar": "https://avatars.githubusercontent.com/u/62250174?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cdbartholomew",
+        "avatar": "https://avatars.githubusercontent.com/u/22917476?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/r266-tech",
+        "avatar": "https://avatars.githubusercontent.com/u/233881301?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/hindsightai/hindsight",
+    "name": "hindsightai/hindsight",
+    "description": "Hindsight: Agent Memory That Learns  ",
+    "language": "Python",
+    "stars": "69046",
+    "forks": "8303",
+    "increased": "2236 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/XiaomingX",
+        "avatar": "https://avatars.githubusercontent.com/u/5387930?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "name": "XiaomingX/ai-money-maker-handbook",
+    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.  ",
+    "language": "CSS",
+    "stars": "10512",
+    "forks": "956",
+    "increased": "1193 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Veykril",
+        "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Anthony-Eid",
+        "avatar": "https://avatars.githubusercontent.com/u/56899983?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/reflectronic",
+        "avatar": "https://avatars.githubusercontent.com/u/27514983?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SomeoneToIgnore",
+        "avatar": "https://avatars.githubusercontent.com/u/2690773?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ConradIrwin",
+        "avatar": "https://avatars.githubusercontent.com/u/94272?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/zed-industries/gpui",
+    "name": "zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that co mbines immediate and ret ained modes. 🚀  ",
+    "language": "Rust",
+    "stars": "4014",
+    "forks": "98",
+    "increased": "918 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/koala73",
+        "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SebastienMelki",
+        "avatar": "https://avatars.githubusercontent.com/u/5787993?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/koala73/worldmonitor",
+    "name": "koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  ",
+    "language": "TypeScript",
+    "stars": "91982",
+    "forks": "14410",
+    "increased": "104 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/hetaoBackend",
+        "avatar": "https://avatars.githubusercontent.com/u/45447813?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SaladDay",
+        "avatar": "https://avatars.githubusercontent.com/u/92240037?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yujiachen-y",
+        "avatar": "https://avatars.githubusercontent.com/u/28509046?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/1anZhang",
+        "avatar": "https://avatars.githubusercontent.com/u/7406491?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zephyr-fallow",
+        "avatar": "https://avatars.githubusercontent.com/u/283546196?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/MiniMax-AI/minimax-code",
+    "name": "MiniMax-AI/minimax-code",
+    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints  ",
+    "language": "TypeScript",
+    "stars": "2796",
+    "forks": "350",
+    "increased": "200 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/elasticsearchmachine",
+        "avatar": "https://avatars.githubusercontent.com/u/58790826?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kimchy",
+        "avatar": "https://avatars.githubusercontent.com/u/41300?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/martijnvg",
+        "avatar": "https://avatars.githubusercontent.com/u/580421?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nik9000",
+        "avatar": "https://avatars.githubusercontent.com/u/215970?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/s1monw",
+        "avatar": "https://avatars.githubusercontent.com/u/973334?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/elastic/elasticsearch",
+    "name": "elastic/elasticsearch",
+    "description": "Free and Open Source, Distributed, RESTful Search Engine  ",
+    "language": "Java",
+    "stars": "79338",
+    "forks": "26191",
+    "increased": "233 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/PurpleDoubleD",
+        "avatar": "https://avatars.githubusercontent.com/u/224399100?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Kizerfluid",
+        "avatar": "https://avatars.githubusercontent.com/u/311560202?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dorengstearns",
+        "avatar": "https://avatars.githubusercontent.com/u/74570837?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "name": "PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.  ",
+    "language": "TypeScript",
+    "stars": "6833",
+    "forks": "988",
+    "increased": "1094 stars today"
+  }
+]
