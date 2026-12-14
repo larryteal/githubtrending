@@ -1,0 +1,385 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/miguel-heygen",
+        "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vanceingalls",
+        "avatar": "https://avatars.githubusercontent.com/u/337856?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jrusso1020",
+        "avatar": "https://avatars.githubusercontent.com/u/7664106?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ukimsanov",
+        "avatar": "https://avatars.githubusercontent.com/u/165517112?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "name": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  ",
+    "language": "TypeScript",
+    "stars": "102585",
+    "forks": "9733",
+    "increased": "2731 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mksglu",
+        "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ipedro",
+        "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ousamabenyounes",
+        "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mksglu/context-mode",
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  ",
+    "language": "JavaScript",
+    "stars": "39853",
+    "forks": "2825",
+    "increased": "1524 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/abhinavxd",
+        "avatar": "https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/csr4422",
+        "avatar": "https://avatars.githubusercontent.com/u/95222913?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jleroy",
+        "avatar": "https://avatars.githubusercontent.com/u/671734?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Gumbraise",
+        "avatar": "https://avatars.githubusercontent.com/u/34947108?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/abhinavxd/libredesk",
+    "name": "abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.  ",
+    "language": "Go",
+    "stars": "4590",
+    "forks": "607",
+    "increased": "773 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ludovic111",
+        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rdbtCVS",
+        "avatar": "https://avatars.githubusercontent.com/u/87152661?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kacpherek",
+        "avatar": "https://avatars.githubusercontent.com/u/54669067?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/horizon-rust/horizon",
+    "name": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.  ",
+    "language": "Rust",
+    "stars": "12253",
+    "forks": "2418",
+    "increased": "87 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/dkundel-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gverma-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vb-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ae-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/173195103?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/quuu",
+        "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/skills",
+    "name": "openai/skills",
+    "description": "Skills Catalog for Codex  ",
+    "language": "Python",
+    "stars": "29627",
+    "forks": "2133",
+    "increased": "99 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Alishahryar1",
+        "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Tanishq-1",
+        "avatar": "https://avatars.githubusercontent.com/u/49880456?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Alishahryar1/free-claude-code",
+    "name": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)  ",
+    "language": "Python",
+    "stars": "79604",
+    "forks": "12357",
+    "increased": "500 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/twobirdsfly",
+        "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/1395490241lhj-code",
+        "avatar": "https://avatars.githubusercontent.com/u/241889220?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/wym572",
+        "avatar": "https://avatars.githubusercontent.com/u/3462704?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rangerTao",
+        "avatar": "https://avatars.githubusercontent.com/u/980101?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/twobirdsfly/Hentai-Park",
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls  ",
+    "language": "TypeScript",
+    "stars": "13924",
+    "forks": "1796",
+    "increased": "3388 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/AlexsJones",
+        "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/three-foxes-in-a-trenchcoat",
+        "avatar": "https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/AlexsJones/llmfit",
+    "name": "AlexsJones/llmfit",
+    "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.  ",
+    "language": "Rust",
+    "stars": "40524",
+    "forks": "2838",
+    "increased": "553 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ajmallesh",
+        "avatar": "https://avatars.githubusercontent.com/u/178829317?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ezl-keygraph",
+        "avatar": "https://avatars.githubusercontent.com/u/252853768?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/keygraphVarun",
+        "avatar": "https://avatars.githubusercontent.com/u/182007681?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/george-keygraph",
+        "avatar": "https://avatars.githubusercontent.com/u/244620289?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/KeygraphHQ/shannon",
+    "name": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.  ",
+    "language": "TypeScript",
+    "stars": "53765",
+    "forks": "6533",
+    "increased": "672 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/teknium1",
+        "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kshitijk4poor",
+        "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OutThisLife",
+        "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/c2h5oh",
+        "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/BearHuddleston",
+        "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you  ",
+    "language": "Python",
+    "stars": "271982",
+    "forks": "62523",
+    "increased": "676 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Chocobo1",
+        "avatar": "https://avatars.githubusercontent.com/u/9395168?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sledgehammer999",
+        "avatar": "https://avatars.githubusercontent.com/u/273315?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/glassez",
+        "avatar": "https://avatars.githubusercontent.com/u/5063477?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Piccirello",
+        "avatar": "https://avatars.githubusercontent.com/u/8296030?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zeule",
+        "avatar": "https://avatars.githubusercontent.com/u/394621?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/qbittorrent/qBittorrent",
+    "name": "qbittorrent/qBittorrent",
+    "description": "qBittorrent BitTorrent client  ",
+    "language": "C++",
+    "stars": "42472",
+    "forks": "5087",
+    "increased": "40 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ted-at-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/95656834?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/simonpfish",
+        "avatar": "https://avatars.githubusercontent.com/u/8716950?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/colin-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/119888926?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/logankilpatrick",
+        "avatar": "https://avatars.githubusercontent.com/u/35577566?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kkahadze-oai",
+        "avatar": "https://avatars.githubusercontent.com/u/269039836?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/openai-cookbook",
+    "name": "openai/openai-cookbook",
+    "description": "Examples and guides for using the OpenAI API  ",
+    "language": "Jupyter Notebook",
+    "stars": "77928",
+    "forks": "13152",
+    "increased": "70 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/rom1v",
+        "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yume-chan",
+        "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/npes87184",
+        "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/brunoais",
+        "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DavidEide",
+        "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Genymobile/scrcpy",
+    "name": "Genymobile/scrcpy",
+    "description": "Display and control your Android device  ",
+    "language": "C",
+    "stars": "157455",
+    "forks": "14426",
+    "increased": "165 stars today"
+  }
+]
