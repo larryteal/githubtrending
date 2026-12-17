@@ -1,0 +1,337 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ashwinm-oai",
+        "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Aismit",
+        "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vb-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gverma-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/plugins",
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins  ",
+    "language": "JavaScript",
+    "stars": "10286",
+    "forks": "1264",
+    "increased": "620 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/danieldaeschle",
+        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/d0dg3r",
+        "avatar": "https://avatars.githubusercontent.com/u/5613114?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cseda-gullivernet",
+        "avatar": "https://avatars.githubusercontent.com/u/264106285?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sedax90",
+        "avatar": "https://avatars.githubusercontent.com/u/5001801?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/danieldaeschle/rusty-teams",
+    "name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.  ",
+    "language": "Rust",
+    "stars": "2677",
+    "forks": "287",
+    "increased": "825 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/miguel-heygen",
+        "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jrusso1020",
+        "avatar": "https://avatars.githubusercontent.com/u/7664106?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vanceingalls",
+        "avatar": "https://avatars.githubusercontent.com/u/337856?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ukimsanov",
+        "avatar": "https://avatars.githubusercontent.com/u/165517112?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "name": "heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.  ",
+    "language": "TypeScript",
+    "stars": "108812",
+    "forks": "10145",
+    "increased": "2118 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/neutmute",
+        "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shayangd",
+        "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect  ",
+    "language": "HTML",
+    "stars": "71505",
+    "forks": "7036",
+    "increased": "753 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mattpocock",
+        "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gabimoncha",
+        "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mattpocock/skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.  ",
+    "language": "Shell",
+    "stars": "349818",
+    "forks": "29668",
+    "increased": "1313 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NetVar1337",
+        "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ChazyTheBest",
+        "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/BitterSecurity/Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team  ",
+    "language": "Python",
+    "stars": "18142",
+    "forks": "3112",
+    "increased": "2614 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Zaneris",
+        "avatar": "https://avatars.githubusercontent.com/u/1270698?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/snow-jallen",
+        "avatar": "https://avatars.githubusercontent.com/u/42281341?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/CXRommel",
+        "avatar": "https://avatars.githubusercontent.com/u/163598847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MangoDevx",
+        "avatar": "https://avatars.githubusercontent.com/u/49873540?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Zaneris/passenger",
+    "name": "Zaneris/passenger",
+    "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.  ",
+    "language": "C#",
+    "stars": "1936",
+    "forks": "141",
+    "increased": "523 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ludovic111",
+        "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rdbtCVS",
+        "avatar": "https://avatars.githubusercontent.com/u/87152661?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kacpherek",
+        "avatar": "https://avatars.githubusercontent.com/u/54669067?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/levzzz5154",
+        "avatar": "https://avatars.githubusercontent.com/u/86072227?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/horizon-rust/horizon",
+    "name": "horizon-rust/horizon",
+    "description": "Minecraft 26.3 rewritten in Rust.  ",
+    "language": "Rust",
+    "stars": "14900",
+    "forks": "2516",
+    "increased": "1040 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/shantanu156",
+        "avatar": "https://avatars.githubusercontent.com/u/62331655?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MubashirAziz1",
+        "avatar": "https://avatars.githubusercontent.com/u/141399769?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/jamwithai/production-agentic-rag-course",
+    "name": "jamwithai/production-agentic-rag-course",
+    "language": "Python",
+    "stars": "10984",
+    "forks": "2360",
+    "increased": "173 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/wangxiyuan",
+        "avatar": "https://avatars.githubusercontent.com/u/10891919?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zhangxinyuehfad",
+        "avatar": "https://avatars.githubusercontent.com/u/59153331?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Potabk",
+        "avatar": "https://avatars.githubusercontent.com/u/166481948?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MengqingCao",
+        "avatar": "https://avatars.githubusercontent.com/u/52243582?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MrZ20",
+        "avatar": "https://avatars.githubusercontent.com/u/121143079?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/vllm-project/vllm-ascend",
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend  ",
+    "language": "Python",
+    "stars": "3394",
+    "forks": "3053",
+    "increased": "6 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/knqyf263",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DmitriyLewen",
+        "avatar": "https://avatars.githubusercontent.com/u/91113035?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nikpivkin",
+        "avatar": "https://avatars.githubusercontent.com/u/100182843?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/simar7",
+        "avatar": "https://avatars.githubusercontent.com/u/1254783?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/aquasecurity/trivy",
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more  ",
+    "language": "Go",
+    "stars": "40550",
+    "forks": "1068",
+    "increased": "48 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ReneWerner87",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Fenny",
+        "avatar": "https://avatars.githubusercontent.com/u/25108519?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gaby",
+        "avatar": "https://avatars.githubusercontent.com/u/835733?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/gofiber/fiber",
+    "name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go  ",
+    "language": "Go",
+    "stars": "40741",
+    "forks": "2238",
+    "increased": "33 stars today"
+  }
+]
