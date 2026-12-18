@@ -1,0 +1,315 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ashwinm-oai",
+        "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Aismit",
+        "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vb-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gverma-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/plugins",
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins  ",
+    "language": "JavaScript",
+    "stars": "11374",
+    "forks": "1346",
+    "increased": "1248 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mattpocock",
+        "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gabimoncha",
+        "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mattpocock/skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.  ",
+    "language": "Shell",
+    "stars": "351007",
+    "forks": "29757",
+    "increased": "1347 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/neutmute",
+        "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shayangd",
+        "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect  ",
+    "language": "HTML",
+    "stars": "72651",
+    "forks": "7106",
+    "increased": "1265 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/markmcd",
+        "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Giom-V",
+        "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thorwebdev",
+        "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-gemini/gemini-skills",
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions  ",
+    "language": "Python",
+    "stars": "6063",
+    "forks": "646",
+    "increased": "265 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/danieldaeschle",
+        "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/d0dg3r",
+        "avatar": "https://avatars.githubusercontent.com/u/5613114?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cseda-gullivernet",
+        "avatar": "https://avatars.githubusercontent.com/u/264106285?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sedax90",
+        "avatar": "https://avatars.githubusercontent.com/u/5001801?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/danieldaeschle/rusty-teams",
+    "name": "danieldaeschle/rusty-teams",
+    "description": "A fast, native Microsoft Teams chat client.  ",
+    "language": "Rust",
+    "stars": "3090",
+    "forks": "330",
+    "increased": "670 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ReneWerner87",
+        "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Fenny",
+        "avatar": "https://avatars.githubusercontent.com/u/25108519?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gaby",
+        "avatar": "https://avatars.githubusercontent.com/u/835733?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/gofiber/fiber",
+    "name": "gofiber/fiber",
+    "description": "⚡️ Express inspired web framework written in Go  ",
+    "language": "Go",
+    "stars": "41003",
+    "forks": "2251",
+    "increased": "385 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/adeebshihadeh",
+        "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sshane",
+        "avatar": "https://avatars.githubusercontent.com/u/25857203?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/deanlee",
+        "avatar": "https://avatars.githubusercontent.com/u/27770?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/pd0wm",
+        "avatar": "https://avatars.githubusercontent.com/u/1314752?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/haraschax",
+        "avatar": "https://avatars.githubusercontent.com/u/6804392?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/commaai/openpilot",
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.  ",
+    "language": "Python",
+    "stars": "65410",
+    "forks": "11585",
+    "increased": "218 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/knqyf263",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DmitriyLewen",
+        "avatar": "https://avatars.githubusercontent.com/u/91113035?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nikpivkin",
+        "avatar": "https://avatars.githubusercontent.com/u/100182843?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/simar7",
+        "avatar": "https://avatars.githubusercontent.com/u/1254783?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/aquasecurity/trivy",
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more  ",
+    "language": "Go",
+    "stars": "40848",
+    "forks": "1082",
+    "increased": "369 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Zaneris",
+        "avatar": "https://avatars.githubusercontent.com/u/1270698?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/snow-jallen",
+        "avatar": "https://avatars.githubusercontent.com/u/42281341?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/CXRommel",
+        "avatar": "https://avatars.githubusercontent.com/u/163598847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MangoDevx",
+        "avatar": "https://avatars.githubusercontent.com/u/49873540?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Zaneris/passenger",
+    "name": "Zaneris/passenger",
+    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.  ",
+    "language": "C#",
+    "stars": "2182",
+    "forks": "153",
+    "increased": "386 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NetVar1337",
+        "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ChazyTheBest",
+        "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/BitterSecurity/Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team  ",
+    "language": "Python",
+    "stars": "19292",
+    "forks": "3258",
+    "increased": "1419 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/obra",
+        "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arittr",
+        "avatar": "https://avatars.githubusercontent.com/u/5742859?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clkao",
+        "avatar": "https://avatars.githubusercontent.com/u/69736?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arimu1",
+        "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/obra/superpowers",
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.  ",
+    "language": "Shell",
+    "stars": "339867",
+    "forks": "30260",
+    "increased": "571 stars today"
+  }
+]
