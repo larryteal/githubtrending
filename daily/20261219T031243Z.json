@@ -1,0 +1,377 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mattpocock",
+        "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gabimoncha",
+        "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mattpocock/skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.  ",
+    "language": "Shell",
+    "stars": "352134",
+    "forks": "29854",
+    "increased": "stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Leonxlnx",
+        "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ThomasKirst",
+        "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mogheess",
+        "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Leonxlnx/cinetic",
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.  ",
+    "language": "TypeScript",
+    "stars": "4147",
+    "forks": "284",
+    "increased": "677 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ashwinm-oai",
+        "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Aismit",
+        "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vb-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gverma-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/plugins",
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins  ",
+    "language": "JavaScript",
+    "stars": "12044",
+    "forks": "1412",
+    "increased": "1136 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/dstogov",
+        "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nikic",
+        "avatar": "https://avatars.githubusercontent.com/u/216080?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/weltling",
+        "avatar": "https://avatars.githubusercontent.com/u/22016?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cmb69",
+        "avatar": "https://avatars.githubusercontent.com/u/2306138?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/iliaal",
+        "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/php/php-src",
+    "name": "php/php-src",
+    "description": "The PHP Interpreter  ",
+    "language": "C",
+    "stars": "41996",
+    "forks": "8565",
+    "increased": "24 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/markmcd",
+        "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Giom-V",
+        "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thorwebdev",
+        "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-gemini/gemini-skills",
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions  ",
+    "language": "Python",
+    "stars": "6619",
+    "forks": "679",
+    "increased": "718 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/adeebshihadeh",
+        "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sshane",
+        "avatar": "https://avatars.githubusercontent.com/u/25857203?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/deanlee",
+        "avatar": "https://avatars.githubusercontent.com/u/27770?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/pd0wm",
+        "avatar": "https://avatars.githubusercontent.com/u/1314752?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/haraschax",
+        "avatar": "https://avatars.githubusercontent.com/u/6804392?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/commaai/openpilot",
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.  ",
+    "language": "Python",
+    "stars": "65867",
+    "forks": "11619",
+    "increased": "719 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/neutmute",
+        "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shayangd",
+        "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect  ",
+    "language": "HTML",
+    "stars": "73653",
+    "forks": "7149",
+    "increased": "1184 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/obra",
+        "avatar": "https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arittr",
+        "avatar": "https://avatars.githubusercontent.com/u/5742859?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clkao",
+        "avatar": "https://avatars.githubusercontent.com/u/69736?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arimu1",
+        "avatar": "https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/obra/superpowers",
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework &amp; software development methodology that works.  ",
+    "language": "Shell",
+    "stars": "340492",
+    "forks": "30302",
+    "increased": "712 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/yili-db",
+        "avatar": "https://avatars.githubusercontent.com/u/132314663?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/maharanay22",
+        "avatar": "https://avatars.githubusercontent.com/u/271375718?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/BenWilson2",
+        "avatar": "https://avatars.githubusercontent.com/u/39283302?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/timothyw553",
+        "avatar": "https://avatars.githubusercontent.com/u/31230953?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/tdas",
+        "avatar": "https://avatars.githubusercontent.com/u/663212?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/unitycatalog/unitycatalog",
+    "name": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data &amp; AI  ",
+    "language": "Java",
+    "stars": "4062",
+    "forks": "759",
+    "increased": "68 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/yujonglee",
+        "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ComputelessComputer",
+        "avatar": "https://avatars.githubusercontent.com/u/63365510?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/duckduckhero",
+        "avatar": "https://avatars.githubusercontent.com/u/16167972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/fastrepl/anarlog",
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.  ",
+    "language": "Rust",
+    "stars": "10615",
+    "forks": "887",
+    "increased": "24 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/knqyf263",
+        "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DmitriyLewen",
+        "avatar": "https://avatars.githubusercontent.com/u/91113035?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nikpivkin",
+        "avatar": "https://avatars.githubusercontent.com/u/100182843?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/simar7",
+        "avatar": "https://avatars.githubusercontent.com/u/1254783?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/aquasecurity/trivy",
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more  ",
+    "language": "Go",
+    "stars": "41122",
+    "forks": "1092",
+    "increased": "323 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/wangxiyuan",
+        "avatar": "https://avatars.githubusercontent.com/u/10891919?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zhangxinyuehfad",
+        "avatar": "https://avatars.githubusercontent.com/u/59153331?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Potabk",
+        "avatar": "https://avatars.githubusercontent.com/u/166481948?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MengqingCao",
+        "avatar": "https://avatars.githubusercontent.com/u/52243582?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MrZ20",
+        "avatar": "https://avatars.githubusercontent.com/u/121143079?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/vllm-project/vllm-ascend",
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend  ",
+    "language": "Python",
+    "stars": "3522",
+    "forks": "3080",
+    "increased": "22 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/peterdsharpe",
+        "avatar": "https://avatars.githubusercontent.com/u/6295985?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ktangsali",
+        "avatar": "https://avatars.githubusercontent.com/u/71059996?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/coreyjadams",
+        "avatar": "https://avatars.githubusercontent.com/u/6619961?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mnabian",
+        "avatar": "https://avatars.githubusercontent.com/u/20804484?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/CharlelieLrt",
+        "avatar": "https://avatars.githubusercontent.com/u/84199758?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NVIDIA/physicsnemo",
+    "name": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models  ",
+    "language": "Python",
+    "stars": "3849",
+    "forks": "894",
+    "increased": "38 stars today"
+  }
+]
