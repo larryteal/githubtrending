@@ -1,0 +1,435 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NetVar1337",
+        "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ChazyTheBest",
+        "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/BitterSecurity/Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team  ",
+    "language": "Python",
+    "stars": "21189",
+    "forks": "3568",
+    "increased": "9491 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ashwinm-oai",
+        "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Aismit",
+        "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vb-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gverma-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openai/plugins",
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins  ",
+    "language": "JavaScript",
+    "stars": "12470",
+    "forks": "1461",
+    "increased": "3746 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/neutmute",
+        "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shayangd",
+        "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect  ",
+    "language": "HTML",
+    "stars": "74496",
+    "forks": "7215",
+    "increased": "4495 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/twobirdsfly",
+        "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/GdUniverse",
+        "avatar": "https://avatars.githubusercontent.com/u/160712409?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/remmylove",
+        "avatar": "https://avatars.githubusercontent.com/u/71435948?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sucipnoto5-bit",
+        "avatar": "https://avatars.githubusercontent.com/u/266496692?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/wym572",
+        "avatar": "https://avatars.githubusercontent.com/u/3462704?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/twobirdsfly/Hentai-Park",
+    "name": "twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls  ",
+    "language": "TypeScript",
+    "stars": "21574",
+    "forks": "2155",
+    "increased": "10070 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bronyaicu",
+        "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hayxe1",
+        "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/digital-bombyx",
+        "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Ray-lea/Argus",
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.  ",
+    "language": "Rust",
+    "stars": "29483",
+    "forks": "979",
+    "increased": "11319 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Leonxlnx",
+        "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ThomasKirst",
+        "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mogheess",
+        "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Leonxlnx/cinetic",
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.  ",
+    "language": "TypeScript",
+    "stars": "7135",
+    "forks": "467",
+    "increased": "4287 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mksglu",
+        "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ipedro",
+        "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ousamabenyounes",
+        "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mksglu/context-mode",
+    "name": "mksglu/context-mode",
+    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  ",
+    "language": "JavaScript",
+    "stars": "43309",
+    "forks": "2853",
+    "increased": "4725 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/abhinavxd",
+        "avatar": "https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/csr4422",
+        "avatar": "https://avatars.githubusercontent.com/u/95222913?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jleroy",
+        "avatar": "https://avatars.githubusercontent.com/u/671734?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Gumbraise",
+        "avatar": "https://avatars.githubusercontent.com/u/34947108?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/abhinavxd/libredesk",
+    "name": "abhinavxd/libredesk",
+    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.  ",
+    "language": "Go",
+    "stars": "5621",
+    "forks": "518",
+    "increased": "1662 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/markmcd",
+        "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Giom-V",
+        "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thorwebdev",
+        "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-gemini/gemini-skills",
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions  ",
+    "language": "Python",
+    "stars": "7472",
+    "forks": "740",
+    "increased": "2090 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/anerli",
+        "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thrgreenwald",
+        "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/RafaelK-F",
+        "avatar": "https://avatars.githubusercontent.com/u/173187461?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/magnitudedev/magnitude",
+    "name": "magnitudedev/magnitude",
+    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.  ",
+    "language": "Rust",
+    "stars": "23452",
+    "forks": "1974",
+    "increased": "4510 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/teknium1",
+        "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kshitijk4poor",
+        "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OutThisLife",
+        "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/c2h5oh",
+        "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/BearHuddleston",
+        "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "name": "NousResearch/hermes-agent",
+    "description": "The agent that grows with you  ",
+    "language": "Python",
+    "stars": "274921",
+    "forks": "62849",
+    "increased": "3706 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/RockChinQ",
+        "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/huanghuoguoguo",
+        "avatar": "https://avatars.githubusercontent.com/u/60681390?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/multica-agent",
+        "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dadachann",
+        "avatar": "https://avatars.githubusercontent.com/u/185672915?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/langbot-app/LangBot",
+    "name": "langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  ",
+    "language": "Python",
+    "stars": "26369",
+    "forks": "2466",
+    "increased": "1952 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/shiyu-coder",
+        "avatar": "https://avatars.githubusercontent.com/u/65760973?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Luciferbobo",
+        "avatar": "https://avatars.githubusercontent.com/u/54936491?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/CharlesJ-ABu",
+        "avatar": "https://avatars.githubusercontent.com/u/18326516?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AnMakc",
+        "avatar": "https://avatars.githubusercontent.com/u/1777564?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/randyy179",
+        "avatar": "https://avatars.githubusercontent.com/u/129808685?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shiyu-coder/Kronos",
+    "name": "shiyu-coder/Kronos",
+    "description": "Kronos: A Foundation Model for the Language of Financial Markets  ",
+    "language": "Python",
+    "stars": "50405",
+    "forks": "8271",
+    "increased": "1507 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mattpocock",
+        "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gabimoncha",
+        "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shuhuNB515",
+        "avatar": "https://avatars.githubusercontent.com/u/181307769?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mattpocock/skills",
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.  ",
+    "language": "Shell",
+    "stars": "353940",
+    "forks": "29996",
+    "increased": "7773 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nwparker",
+        "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/brennanb2025",
+        "avatar": "https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AmethystLiang",
+        "avatar": "https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Jinwoo-H",
+        "avatar": "https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/OrcaWin",
+        "avatar": "https://avatars.githubusercontent.com/u/293788423?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/stablyai/orca",
+    "name": "stablyai/orca",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.  ",
+    "language": "TypeScript",
+    "stars": "199459",
+    "forks": "12915",
+    "increased": "19558 stars this week"
+  }
+]
