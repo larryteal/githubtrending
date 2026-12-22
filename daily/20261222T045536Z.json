@@ -1,0 +1,442 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/sickn33",
+        "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sck000",
+        "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/WHOISABHISHEKADHIKARI",
+        "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/sickn33/agentic-awesome-skills",
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  ",
+    "language": "Python",
+    "stars": "53607",
+    "forks": "7719",
+    "increased": "753 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Leonxlnx",
+        "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ThomasKirst",
+        "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mogheess",
+        "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Leonxlnx/cinetic",
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.  ",
+    "language": "TypeScript",
+    "stars": "9237",
+    "forks": "591",
+    "increased": "1926 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/gaspardzoss",
+        "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bednarikjan",
+        "avatar": "https://avatars.githubusercontent.com/u/5279482?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mircom-g",
+        "avatar": "https://avatars.githubusercontent.com/u/296568301?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/alexanderwaldin",
+        "avatar": "https://avatars.githubusercontent.com/u/3314985?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/winbergs",
+        "avatar": "https://avatars.githubusercontent.com/u/26604270?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google/GNM",
+    "name": "google/GNM",
+    "description": "An open ecosystem of param etric human models and perception stacks, starting with GNM Head.  ",
+    "language": "Python",
+    "stars": "7065",
+    "forks": "621",
+    "increased": "1839 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ananay",
+        "avatar": "https://avatars.githubusercontent.com/u/5569219?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kartikk-k",
+        "avatar": "https://avatars.githubusercontent.com/u/88406357?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/openhackai/OpenHack",
+    "name": "openhackai/OpenHack",
+    "description": "The #1 Open Source Pentest Harness  ",
+    "language": "TypeScript",
+    "stars": "4271",
+    "forks": "691",
+    "increased": "1134 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/debpalash",
+        "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/velixio",
+        "avatar": "https://avatars.githubusercontent.com/u/270455167?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DeryFerd",
+        "avatar": "https://avatars.githubusercontent.com/u/114888155?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kevin9327",
+        "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/debpalash/VoiceStudio",
+    "name": "debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.  ",
+    "language": "Python",
+    "stars": "133446",
+    "forks": "14990",
+    "increased": "1640 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/yujonglee",
+        "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ComputelessComputer",
+        "avatar": "https://avatars.githubusercontent.com/u/63365510?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/duckduckhero",
+        "avatar": "https://avatars.githubusercontent.com/u/16167972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/fastrepl/anarlog",
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.  ",
+    "language": "Rust",
+    "stars": "12701",
+    "forks": "980",
+    "increased": "793 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/warren618",
+        "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shadowinlife",
+        "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/he-yufeng",
+        "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/HKUDS/Vibe-Trading",
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"  ",
+    "language": "Python",
+    "stars": "41859",
+    "forks": "6710",
+    "increased": "311 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/leondz",
+        "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jmartin-tech",
+        "avatar": "https://avatars.githubusercontent.com/u/7873740?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/patriciapampanelli",
+        "avatar": "https://avatars.githubusercontent.com/u/38949950?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/erickgalinkin",
+        "avatar": "https://avatars.githubusercontent.com/u/43585941?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NVIDIA/garak",
+    "name": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner  ",
+    "language": "Python",
+    "stars": "12043",
+    "forks": "1840",
+    "increased": "678 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/hervenivon",
+        "avatar": "https://avatars.githubusercontent.com/u/1057302?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/joanbanbury",
+        "avatar": "https://avatars.githubusercontent.com/u/354409316?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/scenario-labs/skills",
+    "name": "scenario-labs/skills",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.  ",
+    "language": "Python",
+    "stars": "5797",
+    "forks": "546",
+    "increased": "115 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/affaan-m",
+        "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/haelyra",
+        "avatar": "https://avatars.githubusercontent.com/u/49814733?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/montjeffrey",
+        "avatar": "https://avatars.githubusercontent.com/u/24193489?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/affaan-m/ECC",
+    "name": "affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.  ",
+    "language": "JavaScript",
+    "stars": "326403",
+    "forks": "47664",
+    "increased": "616 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/1jehuang",
+        "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SiavZ",
+        "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gdamprint-cmyk",
+        "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/1jehuang/jcode",
+    "name": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows  ",
+    "language": "Rust",
+    "stars": "23496",
+    "forks": "2764",
+    "increased": "442 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/HuskerMinion",
+        "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nuno407",
+        "avatar": "https://avatars.githubusercontent.com/u/11352538?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Uthrom",
+        "avatar": "https://avatars.githubusercontent.com/u/54080913?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/tioan",
+        "avatar": "https://avatars.githubusercontent.com/u/259990?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/miraassist",
+        "avatar": "https://avatars.githubusercontent.com/u/343333049?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/HuskerMinion/techo5",
+    "name": "HuskerMinion/techo5",
+    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.  ",
+    "language": "Go",
+    "stars": "1800",
+    "forks": "229",
+    "increased": "159 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/The3seus",
+        "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/HiveForensicsAI",
+        "avatar": "https://avatars.githubusercontent.com/u/55617089?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/newgodev",
+        "avatar": "https://avatars.githubusercontent.com/u/229359664?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mahdikarray",
+        "avatar": "https://avatars.githubusercontent.com/u/80113774?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Bxsi-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/363481377?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/HiveForensics-AI/knolo-core",
+    "name": "HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.  ",
+    "language": "JavaScript",
+    "stars": "1245",
+    "forks": "371",
+    "increased": "471 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mrin9",
+        "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nautaa",
+        "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yigitkucuk",
+        "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/deepseek-ai/3FS",
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  ",
+    "language": "C++",
+    "stars": "11732",
+    "forks": "1269",
+    "increased": "396 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ZhuLinsen",
+        "avatar": "https://avatars.githubusercontent.com/u/42829555?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/massif-01",
+        "avatar": "https://avatars.githubusercontent.com/u/176381099?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/freesme",
+        "avatar": "https://avatars.githubusercontent.com/u/56824280?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Activer007",
+        "avatar": "https://avatars.githubusercontent.com/u/30621586?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/birdxs",
+        "avatar": "https://avatars.githubusercontent.com/u/36181736?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "name": "ZhuLinsen/daily_stock_analysis",
+    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.  ",
+    "language": "Python",
+    "stars": "78278",
+    "forks": "60285",
+    "increased": "137 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/MengTo",
+        "avatar": "https://avatars.githubusercontent.com/u/1065452?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/MengTo/Skills",
+    "name": "MengTo/Skills",
+    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.  ",
+    "language": "HTML",
+    "stars": "12608",
+    "forks": "1360",
+    "increased": "505 stars today"
+  }
+]
