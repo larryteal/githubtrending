@@ -1,0 +1,683 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/harupy",
+        "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/B-Step62",
+        "avatar": "https://avatars.githubusercontent.com/u/31463517?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mlflow/mlflow",
+    "name": "mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.  ",
+    "language": "Python",
+    "stars": "29625",
+    "forks": "6807",
+    "increased": "14 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/samuelcolvin",
+        "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Viicos",
+        "avatar": "https://avatars.githubusercontent.com/u/65306057?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sydney-runkle",
+        "avatar": "https://avatars.githubusercontent.com/u/54324534?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dmontagu",
+        "avatar": "https://avatars.githubusercontent.com/u/35119617?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/pydantic/pydantic",
+    "name": "pydantic/pydantic",
+    "description": "Data validation using Python type hints  ",
+    "language": "Python",
+    "stars": "30236",
+    "forks": "3408",
+    "increased": "34 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mjsax",
+        "avatar": "https://avatars.githubusercontent.com/u/8959638?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ijuma",
+        "avatar": "https://avatars.githubusercontent.com/u/24747?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hachikuji",
+        "avatar": "https://avatars.githubusercontent.com/u/12502538?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dajac",
+        "avatar": "https://avatars.githubusercontent.com/u/157182?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/guozhangwang",
+        "avatar": "https://avatars.githubusercontent.com/u/10729597?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/apache/kafka",
+    "name": "apache/kafka",
+    "description": "Apache Kafka - A distributed event streaming platform  ",
+    "language": "Java",
+    "stars": "34477",
+    "forks": "15793",
+    "increased": "17 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ryansolid",
+        "avatar": "https://avatars.githubusercontent.com/u/2768267?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/brenelz",
+        "avatar": "https://avatars.githubusercontent.com/u/184235?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/solidjs/solid",
+    "name": "solidjs/solid",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.  ",
+    "language": "TypeScript",
+    "stars": "37219",
+    "forks": "1264",
+    "increased": "1 star today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Rich-Harris",
+        "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dummdidumm",
+        "avatar": "https://avatars.githubusercontent.com/u/5968653?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Conduitry",
+        "avatar": "https://avatars.githubusercontent.com/u/16696352?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/trueadm",
+        "avatar": "https://avatars.githubusercontent.com/u/1519870?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/sveltejs/svelte",
+    "name": "sveltejs/svelte",
+    "description": "web development for the rest of us  ",
+    "language": "JavaScript",
+    "stars": "90257",
+    "forks": "5461",
+    "increased": "24 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/rsc",
+        "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/griesemer",
+        "avatar": "https://avatars.githubusercontent.com/u/8528975?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/robpike",
+        "avatar": "https://avatars.githubusercontent.com/u/4324516?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ianlancetaylor",
+        "avatar": "https://avatars.githubusercontent.com/u/3194333?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bradfitz",
+        "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/golang/go",
+    "name": "golang/go",
+    "description": "The Go programming language  ",
+    "language": "Go",
+    "stars": "138429",
+    "forks": "19607",
+    "increased": "45 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/trivialfis",
+        "avatar": "https://avatars.githubusercontent.com/u/16746409?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/tqchen",
+        "avatar": "https://avatars.githubusercontent.com/u/2577440?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/chyunsu3",
+        "avatar": "https://avatars.githubusercontent.com/u/2532981?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/RAMitchell",
+        "avatar": "https://avatars.githubusercontent.com/u/7307640?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/pommedeterresautee",
+        "avatar": "https://avatars.githubusercontent.com/u/1029874?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/dmlc/xgboost",
+    "name": "dmlc/xgboost",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow  ",
+    "language": "C++",
+    "stars": "29190",
+    "forks": "9049",
+    "increased": "5 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vllm-agent",
+        "avatar": "https://avatars.githubusercontent.com/u/272371455?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/DarkLight1337",
+        "avatar": "https://avatars.githubusercontent.com/u/44970335?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codex",
+        "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mgoin",
+        "avatar": "https://avatars.githubusercontent.com/u/3195154?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/vllm-project/vllm",
+    "name": "vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs  ",
+    "language": "Python",
+    "stars": "99451",
+    "forks": "26730",
+    "increased": "55 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/janober",
+        "avatar": "https://avatars.githubusercontent.com/u/6249596?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ivov",
+        "avatar": "https://avatars.githubusercontent.com/u/44588767?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/netroy",
+        "avatar": "https://avatars.githubusercontent.com/u/196144?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/RicardoE105",
+        "avatar": "https://avatars.githubusercontent.com/u/16496553?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/n8n-io/n8n",
+    "name": "n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.  ",
+    "language": "TypeScript",
+    "stars": "215200",
+    "forks": "61971",
+    "increased": "139 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/zcbenz",
+        "avatar": "https://avatars.githubusercontent.com/u/639601?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kevinsawicki",
+        "avatar": "https://avatars.githubusercontent.com/u/671378?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/codebytere",
+        "avatar": "https://avatars.githubusercontent.com/u/2036040?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MarshallOfSound",
+        "avatar": "https://avatars.githubusercontent.com/u/6634592?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nornagon",
+        "avatar": "https://avatars.githubusercontent.com/u/172800?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/electron/electron",
+    "name": "electron/electron",
+    "description": "  Build cross-platform desktop apps wit h JavaScript, HTML, and CSS  ",
+    "language": "C++",
+    "stars": "124549",
+    "forks": "18021",
+    "increased": "17 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nzakas",
+        "avatar": "https://avatars.githubusercontent.com/u/38546?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mdjermanovic",
+        "avatar": "https://avatars.githubusercontent.com/u/44349756?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ilyavolodin",
+        "avatar": "https://avatars.githubusercontent.com/u/1380062?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/not-an-aardvark",
+        "avatar": "https://avatars.githubusercontent.com/u/11638619?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mysticatea",
+        "avatar": "https://avatars.githubusercontent.com/u/1937871?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/eslint/eslint",
+    "name": "eslint/eslint",
+    "description": "Find and fix problems in your JavaScript code.  ",
+    "language": "JavaScript",
+    "stars": "27787",
+    "forks": "5241",
+    "increased": "4 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ruvnet",
+        "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/proffesor-for-testing",
+        "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/aepod",
+        "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/ruvnet/RuView",
+    "name": "ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.  ",
+    "language": "Rust",
+    "stars": "110142",
+    "forks": "14186",
+    "increased": "649 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/bep",
+        "avatar": "https://avatars.githubusercontent.com/u/394382?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jmooring",
+        "avatar": "https://avatars.githubusercontent.com/u/335669?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/spf13",
+        "avatar": "https://avatars.githubusercontent.com/u/173412?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/anthonyfok",
+        "avatar": "https://avatars.githubusercontent.com/u/1274764?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/gohugoio/hugo",
+    "name": "gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites.  ",
+    "language": "Go",
+    "stars": "90929",
+    "forks": "8494",
+    "increased": "14 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/viettranx",
+        "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mrgoonie",
+        "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clark-cant",
+        "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/fivvvvvv",
+        "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.  ",
+    "language": "Python",
+    "stars": "168743",
+    "forks": "17620",
+    "increased": "1249 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/erh",
+        "avatar": "https://avatars.githubusercontent.com/u/12109?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dwight",
+        "avatar": "https://avatars.githubusercontent.com/u/17261?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/benety",
+        "avatar": "https://avatars.githubusercontent.com/u/5374530?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/astaple",
+        "avatar": "https://avatars.githubusercontent.com/u/33134?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/RedBeard0531",
+        "avatar": "https://avatars.githubusercontent.com/u/118456?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mongodb/mongo",
+    "name": "mongodb/mongo",
+    "description": "The MongoDB Database  ",
+    "language": "C++",
+    "stars": "28801",
+    "forks": "5881",
+    "increased": "7 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/stianst",
+        "avatar": "https://avatars.githubusercontent.com/u/2271511?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/patriot1burke",
+        "avatar": "https://avatars.githubusercontent.com/u/704239?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mposolda",
+        "avatar": "https://avatars.githubusercontent.com/u/1223965?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/edewit",
+        "avatar": "https://avatars.githubusercontent.com/u/51133?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/keycloak/keycloak",
+    "name": "keycloak/keycloak",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services  ",
+    "language": "Java",
+    "stars": "38636",
+    "forks": "9420",
+    "increased": "23 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/kalil0321",
+        "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/johnson020202",
+        "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/itzzdev09",
+        "avatar": "https://avatars.githubusercontent.com/u/101206178?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/kalil0321/reverse-api-engineer",
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  ",
+    "language": "Python",
+    "stars": "8816",
+    "forks": "872",
+    "increased": "851 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/samsat701",
+        "avatar": "https://avatars.githubusercontent.com/u/145064993?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/abhipi",
+        "avatar": "https://avatars.githubusercontent.com/u/75244191?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ljoenvidia",
+        "avatar": "https://avatars.githubusercontent.com/u/185442770?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/samirn-dev",
+        "avatar": "https://avatars.githubusercontent.com/u/266802867?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sanjsomayajula",
+        "avatar": "https://avatars.githubusercontent.com/u/173739430?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NVIDIA/NOCA",
+    "name": "NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.  ",
+    "language": "Python",
+    "stars": "11333",
+    "forks": "937",
+    "increased": "2957 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/badlogic",
+        "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mitsuhiko",
+        "avatar": "https://avatars.githubusercontent.com/u/7396?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/christianklotz",
+        "avatar": "https://avatars.githubusercontent.com/u/69443?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/davidbrai",
+        "avatar": "https://avatars.githubusercontent.com/u/351026?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cristinaponcela",
+        "avatar": "https://avatars.githubusercontent.com/u/140309543?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/earendil-works/pi",
+    "name": "earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI  ",
+    "language": "TypeScript",
+    "stars": "129047",
+    "forks": "16772",
+    "increased": "526 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/ChiragAgg5k",
+        "avatar": "https://avatars.githubusercontent.com/u/110609663?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/eldadfux",
+        "avatar": "https://avatars.githubusercontent.com/u/1297371?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/abnegate",
+        "avatar": "https://avatars.githubusercontent.com/u/5857008?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/HarshMN2345",
+        "avatar": "https://avatars.githubusercontent.com/u/127186841?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/appwrite/appwrite",
+    "name": "appwrite/appwrite",
+    "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more  ",
+    "language": "TypeScript",
+    "stars": "59260",
+    "forks": "5941",
+    "increased": "34 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/lizhengfeng101",
+        "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/wu21-web",
+        "avatar": "https://avatars.githubusercontent.com/u/149216116?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/chethanuk",
+        "avatar": "https://avatars.githubusercontent.com/u/16241795?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Qiyuanqiii",
+        "avatar": "https://avatars.githubusercontent.com/u/267806965?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/stay-foolish-forever",
+        "avatar": "https://avatars.githubusercontent.com/u/61303077?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/alibaba/open-code-review",
+    "name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.  ",
+    "language": "Go",
+    "stars": "60464",
+    "forks": "4682",
+    "increased": "414 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/mrdoob",
+        "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Mugen87",
+        "avatar": "https://avatars.githubusercontent.com/u/12612165?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sunag",
+        "avatar": "https://avatars.githubusercontent.com/u/502810?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/alteredq",
+        "avatar": "https://avatars.githubusercontent.com/u/438022?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/WestLangley",
+        "avatar": "https://avatars.githubusercontent.com/u/1000017?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/mrdoob/three.js",
+    "name": "mrdoob/three.js",
+    "description": "JavaScript 3D Library.  ",
+    "language": "JavaScript",
+    "stars": "122364",
+    "forks": "37475",
+    "increased": "150 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/evanw",
+        "avatar": "https://avatars.githubusercontent.com/u/406394?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rtsao",
+        "avatar": "https://avatars.githubusercontent.com/u/780408?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/magic-akari",
+        "avatar": "https://avatars.githubusercontent.com/u/7829098?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jridgewell",
+        "avatar": "https://avatars.githubusercontent.com/u/112982?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/viankakrisna",
+        "avatar": "https://avatars.githubusercontent.com/u/9636410?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/evanw/esbuild",
+    "name": "evanw/esbuild",
+    "description": "An extremely fast bundler for the web  ",
+    "language": "Go",
+    "stars": "40340",
+    "forks": "1448",
+    "increased": "4 stars today"
+  }
+]
