@@ -1,0 +1,407 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Leonxlnx",
+        "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ThomasKirst",
+        "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mogheess",
+        "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Leonxlnx/cinetic",
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.  ",
+    "language": "TypeScript",
+    "stars": "13055",
+    "forks": "812",
+    "increased": "9306 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/SF-Zhou",
+        "avatar": "https://avatars.githubusercontent.com/u/7477599?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mrin9",
+        "avatar": "https://avatars.githubusercontent.com/u/5056899?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ApacheWang",
+        "avatar": "https://avatars.githubusercontent.com/u/17928158?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nautaa",
+        "avatar": "https://avatars.githubusercontent.com/u/25190284?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/yigitkucuk",
+        "avatar": "https://avatars.githubusercontent.com/u/91060732?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/deepseek-ai/3FS",
+    "name": "deepseek-ai/3FS",
+    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  ",
+    "language": "C++",
+    "stars": "12818",
+    "forks": "1344",
+    "increased": "ek"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/kalil0321",
+        "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/johnson020202",
+        "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/itzzdev09",
+        "avatar": "https://avatars.githubusercontent.com/u/101206178?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/kalil0321/reverse-api-engineer",
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  ",
+    "language": "Python",
+    "stars": "11711",
+    "forks": "1081",
+    "increased": "4978 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/yujonglee",
+        "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ComputelessComputer",
+        "avatar": "https://avatars.githubusercontent.com/u/63365510?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/duckduckhero",
+        "avatar": "https://avatars.githubusercontent.com/u/16167972?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/fastrepl/anarlog",
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for priva te meetings. Bot-free, l ocal SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.  ",
+    "language": "Rust",
+    "stars": "14493",
+    "forks": "1067",
+    "increased": "4169 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/neutmute",
+        "avatar": "https://avatars.githubusercontent.com/u/1303131?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shayangd",
+        "avatar": "https://avatars.githubusercontent.com/u/192189596?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shanraisshan/claude-code-best-practice",
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect  ",
+    "language": "HTML",
+    "stars": "75935",
+    "forks": "7339",
+    "increased": "2788 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/leondz",
+        "avatar": "https://avatars.githubusercontent.com/u/121934?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jmartin-tech",
+        "avatar": "https://avatars.githubusercontent.com/u/7873740?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/patriciapampanelli",
+        "avatar": "https://avatars.githubusercontent.com/u/38949950?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/erickgalinkin",
+        "avatar": "https://avatars.githubusercontent.com/u/43585941?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NVIDIA/garak",
+    "name": "NVIDIA/garak",
+    "description": "the LLM vulnerability scanner  ",
+    "language": "Python",
+    "stars": "13264",
+    "forks": "1943",
+    "increased": "2675 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/warren618",
+        "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shadowinlife",
+        "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/he-yufeng",
+        "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/HKUDS/Vibe-Trading",
+    "name": "HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"  ",
+    "language": "on",
+    "stars": "43750",
+    "forks": "6870",
+    "increased": "3482 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/sickn33",
+        "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sck000",
+        "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/WHOISABHISHEKADHIKARI",
+        "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/sickn33/agentic-awesome-skills",
+    "name": "sickn33/agentic-awesome-skills",
+    "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.  ",
+    "language": "Python",
+    "stars": "55075",
+    "forks": "7884",
+    "increased": "3351 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bronyaicu",
+        "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hayxe1",
+        "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/digital-bombyx",
+        "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Ray-lea/Argus",
+    "name": "Ray-lea/Argus",
+    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.  ",
+    "language": "Rust",
+    "stars": "37512",
+    "forks": "1223",
+    "increased": "11506 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/alextran1502",
+        "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/jrasm91",
+        "avatar": "https://avatars.githubusercontent.com/u/4334196?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/danieldietzler",
+        "avatar": "https://avatars.githubusercontent.com/u/36593685?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mertalev",
+        "avatar": "https://avatars.githubusercontent.com/u/101130780?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/immich-app/immich",
+    "name": "immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.  ",
+    "language": "TypeScript",
+    "stars": "124134",
+    "forks": "8093",
+    "increased": "2295 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Hona",
+        "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kitlangton",
+        "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thdxr",
+        "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/kommander",
+        "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/anomalyco/rune",
+    "name": "anomalyco/rune",
+    "description": "Rune: Native UI framework  ",
+    "language": "Rust",
+    "stars": "14702",
+    "forks": "682",
+    "increased": "2885 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/markmcd",
+        "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Giom-V",
+        "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/thorwebdev",
+        "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-gemini/gemini-skills",
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions  ",
+    "language": "Python",
+    "stars": "8230",
+    "forks": "812",
+    "increased": "1810 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/1jehuang",
+        "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SiavZ",
+        "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gdamprint-cmyk",
+        "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/1jehuang/jcode",
+    "name": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows  ",
+    "language": "Rust",
+    "stars": "24112",
+    "forks": "2814",
+    "increased": "1435 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/0x4m4",
+        "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/aoxley",
+        "avatar": "https://avatars.githubusercontent.com/u/24130283?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/0x4m4/hexstrike-ai",
+    "name": "0x4m4/hexstrike-ai",
+    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.  ",
+    "language": "Python",
+    "stars": "16882",
+    "forks": "3416",
+    "increased": "1690 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Jakubantalik",
+        "avatar": "https://avatars.githubusercontent.com/u/14873517?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Jakubantalik/transitions.dev",
+    "name": "Jakubantalik/transitions.dev",
+    "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.  ",
+    "language": "HTML",
+    "stars": "8066",
+    "forks": "375",
+    "increased": "1047 stars this week"
+  }
+]
