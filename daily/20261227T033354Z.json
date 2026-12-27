@@ -1,0 +1,430 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Thysrael",
+        "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SanderYaz",
+        "avatar": "https://avatars.githubusercontent.com/u/23101420?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Thysrael/Horizon",
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达  ",
+    "language": "Python",
+    "stars": "19765",
+    "forks": "2725",
+    "increased": "1276 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/0x0funky",
+        "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/0x0funky/agent-sprite-forge",
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.  ",
+    "language": "Python",
+    "stars": "8128",
+    "forks": "773",
+    "increased": "512 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/viettranx",
+        "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mrgoonie",
+        "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clark-cant",
+        "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/fivvvvvv",
+        "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.  ",
+    "language": "Python",
+    "stars": "173130",
+    "forks": "17963",
+    "increased": "1299 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Mizux",
+        "avatar": "https://avatars.githubusercontent.com/u/4030234?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/lperron",
+        "avatar": "https://avatars.githubusercontent.com/u/11073005?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/gchatelet",
+        "avatar": "https://avatars.githubusercontent.com/u/149665?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sgatto",
+        "avatar": "https://avatars.githubusercontent.com/u/1061569?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/furnon",
+        "avatar": "https://avatars.githubusercontent.com/u/11072082?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google/or-tools",
+    "name": "google/or-tools",
+    "description": "Google's Operations Research tools:  ",
+    "language": "C++",
+    "stars": "15391",
+    "forks": "2689",
+    "increased": "207 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/kalil0321",
+        "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/johnson020202",
+        "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/itzzdev09",
+        "avatar": "https://avatars.githubusercontent.com/u/101206178?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/kalil0321/reverse-api-engineer",
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  ",
+    "language": "Python",
+    "stars": "13062",
+    "forks": "1198",
+    "increased": "1380 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/actions-user",
+        "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ashwin-ant",
+        "avatar": "https://avatars.githubusercontent.com/u/178951676?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mhegazy",
+        "avatar": "https://avatars.githubusercontent.com/u/8000722?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ltawfik",
+        "avatar": "https://avatars.githubusercontent.com/u/11431944?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/anthropics/claude-code-action",
+    "name": "anthropics/claude-code-action",
+    "language": "TypeScript",
+    "stars": "11045",
+    "forks": "2422",
+    "increased": "253 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/AbhinRustagi",
+        "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/i-subham23",
+        "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ankit-thesys",
+        "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/zahlekhan",
+        "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/thesysdev/openui",
+    "name": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI  ",
+    "language": "TypeScript",
+    "stars": "26887",
+    "forks": "1753",
+    "increased": "938 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/lizhengfeng101",
+        "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/wu21-web",
+        "avatar": "https://avatars.githubusercontent.com/u/149216116?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/chethanuk",
+        "avatar": "https://avatars.githubusercontent.com/u/16241795?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Qiyuanqiii",
+        "avatar": "https://avatars.githubusercontent.com/u/267806965?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/stay-foolish-forever",
+        "avatar": "https://avatars.githubusercontent.com/u/61303077?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/alibaba/open-code-review",
+    "name": "alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.  ",
+    "language": "Go",
+    "stars": "61952",
+    "forks": "4799",
+    "increased": "433 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/genevieve-h",
+        "avatar": "https://avatars.githubusercontent.com/u/352363009?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bebechien",
+        "avatar": "https://avatars.githubusercontent.com/u/19182598?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ASCCJR",
+        "avatar": "https://avatars.githubusercontent.com/u/191003133?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/google-gemini/demolab",
+    "name": "google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos  ",
+    "language": "JavaScript",
+    "stars": "10836",
+    "forks": "667",
+    "increased": "740 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/nik13",
+        "avatar": "https://avatars.githubusercontent.com/u/8347993?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/commitPirate",
+        "avatar": "https://avatars.githubusercontent.com/u/237830762?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NVJKKartik",
+        "avatar": "https://avatars.githubusercontent.com/u/114015823?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/khushalsonawat",
+        "avatar": "https://avatars.githubusercontent.com/u/72885226?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/future-agi/future-agi",
+    "name": "future-agi/future-agi",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.  ",
+    "language": "Python",
+    "stars": "6538",
+    "forks": "804",
+    "increased": "906 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sergebulaev",
+        "avatar": "https://avatars.githubusercontent.com/u/241980?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Prasadkurapati",
+        "avatar": "https://avatars.githubusercontent.com/u/183766227?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/sergebulaev/linkedin-skills",
+    "name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.  ",
+    "language": "Python",
+    "stars": "7343",
+    "forks": "1122",
+    "increased": "71 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/cixzhang",
+        "avatar": "https://avatars.githubusercontent.com/u/2781099?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/josephfarina",
+        "avatar": "https://avatars.githubusercontent.com/u/17398284?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rubyycheung",
+        "avatar": "https://avatars.githubusercontent.com/u/254546175?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/vjeux",
+        "avatar": "https://avatars.githubusercontent.com/u/197597?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/meta/astryx",
+    "name": "meta/astryx",
+    "description": "An open source design system that's fully customizable and agent ready  ",
+    "language": "TypeScript",
+    "stars": "37877",
+    "forks": "2873",
+    "increased": "183 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/RxinnotRstar",
+        "avatar": "https://avatars.githubusercontent.com/u/56676566?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/xyss415",
+        "avatar": "https://avatars.githubusercontent.com/u/213371072?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/BUGDey",
+        "avatar": "https://avatars.githubusercontent.com/u/139828046?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/huangguiniab",
+        "avatar": "https://avatars.githubusercontent.com/u/47934913?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Arctic-Ice67",
+        "avatar": "https://avatars.githubusercontent.com/u/290745533?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "name": "RxinnotRstar/Rxinns-video-museum",
+    "description": "收录某些奇怪的视频。  ",
+    "language": "JavaScript",
+    "stars": "6368",
+    "forks": "391",
+    "increased": "930 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/myhloli",
+        "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Sidney233",
+        "avatar": "https://avatars.githubusercontent.com/u/54933042?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dt-yy",
+        "avatar": "https://avatars.githubusercontent.com/u/102640628?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/opendatalab/MinerU",
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.  ",
+    "language": "Python",
+    "stars": "86435",
+    "forks": "7070",
+    "increased": "71 stars today"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/agegr",
+        "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/shani-singh1",
+        "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Zhangs-11",
+        "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/agegr/pi-web",
+    "name": "agegr/pi-web",
+    "description": "Web UI for the pi coding agent  ",
+    "language": "TypeScript",
+    "stars": "9340",
+    "forks": "1421",
+    "increased": "157 stars today"
+  }
+]
