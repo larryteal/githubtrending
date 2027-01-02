@@ -1,0 +1,424 @@
+[
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/0x0funky",
+        "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hwl668",
+        "avatar": "https://avatars.githubusercontent.com/u/219405606?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/freespace8",
+        "avatar": "https://avatars.githubusercontent.com/u/4084411?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/0x0funky/agent-sprite-forge",
+    "name": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.  ",
+    "language": "Python",
+    "stars": "16780",
+    "forks": "1354",
+    "increased": "9273 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Thysrael",
+        "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/AdithyanandanArun",
+        "avatar": "https://avatars.githubusercontent.com/u/224833376?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rudycelekli",
+        "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/arjunbattula17",
+        "avatar": "https://avatars.githubusercontent.com/u/294200613?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Thysrael/Horizon",
+    "name": "Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达  ",
+    "language": "Python",
+    "stars": "25319",
+    "forks": "3241",
+    "increased": "7767 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/myhloli",
+        "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Sidney233",
+        "avatar": "https://avatars.githubusercontent.com/u/54933042?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/dt-yy",
+        "avatar": "https://avatars.githubusercontent.com/u/102640628?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/opendatalab/MinerU",
+    "name": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.  ",
+    "language": "Python",
+    "stars": "91052",
+    "forks": "7312",
+    "increased": "5320 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/kalil0321",
+        "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/johnson020202",
+        "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/maxazure",
+        "avatar": "https://avatars.githubusercontent.com/u/405711?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/kalil0321/reverse-api-engineer",
+    "name": "kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.  ",
+    "language": "Python",
+    "stars": "18491",
+    "forks": "1701",
+    "increased": "7012 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/NetVar1337",
+        "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/cursoragent",
+        "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/samirhvbr",
+        "avatar": "https://avatars.githubusercontent.com/u/123646616?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/BitterSecurity/Decepticon",
+    "name": "BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team  ",
+    "language": "Python",
+    "stars": "34388",
+    "forks": "6083",
+    "increased": "9949 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Panniantong",
+        "avatar": "https://avatars.githubusercontent.com/u/73925474?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/LohseZSai",
+        "avatar": "https://avatars.githubusercontent.com/u/116092574?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/remote-controlled-man",
+        "avatar": "https://avatars.githubusercontent.com/u/134844631?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/nyxst4ck",
+        "avatar": "https://avatars.githubusercontent.com/u/289980115?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Panniantong/Agent-Reach",
+    "name": "Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.  ",
+    "language": "Python",
+    "stars": "132277",
+    "forks": "11877",
+    "increased": "8655 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/anhao",
+        "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/H-Bole",
+        "avatar": "https://avatars.githubusercontent.com/u/102267145?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hamr-hub",
+        "avatar": "https://avatars.githubusercontent.com/u/120086134?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/woaibiancheng111",
+        "avatar": "https://avatars.githubusercontent.com/u/145816002?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/anhao/ai-pose-gallery-zh",
+    "name": "anhao/ai-pose-gallery-zh",
+    "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)  ",
+    "language": "TypeScript",
+    "stars": "14040",
+    "forks": "3503",
+    "increased": "2851 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/viettranx",
+        "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mrgoonie",
+        "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/clark-cant",
+        "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/ryrk1020",
+        "avatar": "https://avatars.githubusercontent.com/u/99131573?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.  ",
+    "language": "Python",
+    "stars": "178059",
+    "forks": "18380",
+    "increased": "6816 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/shinyobjectz",
+        "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Sarverott",
+        "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/JimGHTB12",
+        "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/SirSicard",
+        "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/shinyobjectz/raea",
+    "name": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.  ",
+    "language": "TypeScript",
+    "stars": "10365",
+    "forks": "735",
+    "increased": "3557 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/sergebulaev",
+        "avatar": "https://avatars.githubusercontent.com/u/241980?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Prasadkurapati",
+        "avatar": "https://avatars.githubusercontent.com/u/183766227?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/sergebulaev/linkedin-skills",
+    "name": "sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.  ",
+    "language": "Python",
+    "stars": "9980",
+    "forks": "1247",
+    "increased": "3072 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Labmem-Zhouyx",
+        "avatar": "https://avatars.githubusercontent.com/u/63361337?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/a710128",
+        "avatar": "https://avatars.githubusercontent.com/u/8132992?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/bcsdcox",
+        "avatar": "https://avatars.githubusercontent.com/u/40820394?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/liuxin99",
+        "avatar": "https://avatars.githubusercontent.com/u/33060143?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/VoxInstruct",
+        "avatar": "https://avatars.githubusercontent.com/u/167593451?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/OpenBMB/VoxCPM",
+    "name": "OpenBMB/VoxCPM",
+    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning  ",
+    "language": "Python",
+    "stars": "47300",
+    "forks": "5337",
+    "increased": "2621 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/WillemJiang",
+        "avatar": "https://avatars.githubusercontent.com/u/219644?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/MagicCube",
+        "avatar": "https://avatars.githubusercontent.com/u/1003147?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/hetaoBackend",
+        "avatar": "https://avatars.githubusercontent.com/u/45447813?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/henry-byted",
+        "avatar": "https://avatars.githubusercontent.com/u/209858577?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/bytedance/deer-flow",
+    "name": "bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.  ",
+    "language": "Python",
+    "stars": "88652",
+    "forks": "12702",
+    "increased": "1784 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/Gamer92000",
+        "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/claude",
+        "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/rafaeljabbour",
+        "avatar": "https://avatars.githubusercontent.com/u/68986198?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/Nt-f",
+        "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/baudneo",
+        "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/Gamer92000/echo-dot-assist",
+    "name": "Gamer92000/echo-dot-assist",
+    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.  ",
+    "language": "C",
+    "stars": "4963",
+    "forks": "440",
+    "increased": "1356 stars this week"
+  },
+  {
+    "builders": [
+      {
+        "profile": "https://github.com/shi-eric",
+        "avatar": "https://avatars.githubusercontent.com/u/97630937?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/mmacklin",
+        "avatar": "https://avatars.githubusercontent.com/u/1754088?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/christophercrouzet",
+        "avatar": "https://avatars.githubusercontent.com/u/1691255?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/actions-user",
+        "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4"
+      },
+      {
+        "profile": "https://github.com/c0d1f1ed",
+        "avatar": "https://avatars.githubusercontent.com/u/1659707?s=40&amp;v=4"
+      }
+    ],
+    "repository": "https://github.com/NVIDIA/warp",
+    "name": "NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.  ",
+    "language": "Python",
+    "stars": "9101",
+    "forks": "902",
+    "increased": "1550 stars this week"
+  }
+]
